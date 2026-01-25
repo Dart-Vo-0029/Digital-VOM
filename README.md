@@ -6,6 +6,8 @@ The main components include:
 * **16×2 LCD with HD44780 driver**
 
 Using these components, I developed a compact and practical digital VOM capable of accurately measuring and displaying voltage values.
+# Software
+The project was programmed using Keil C and is efficient and reliable in operation.
 # Demonstration
 ## Breadboard Implementation:
 Picture demo:
