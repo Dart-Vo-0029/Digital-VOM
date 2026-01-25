@@ -16,6 +16,6 @@ Video demo:
 Picture demo:
 ![PCB overview](Digital_VOM/DEMO/Pic_PCB/Demo_1.jpg)
 
-![PCB overview_2](Digital_VOM/DEMO/Pic_PCB/Demo_2.jpg)
+![PCB overview_2](Digital_VOM/DEMO/Pic_PCB/demo_2.jpg)
 
-![PCB overview_3](Digital_VOM/DEMO/Pic_PCB/Demo_3.jpg)
+![PCB overview_3](Digital_VOM/DEMO/Pic_PCB/demo_3.jpg)
